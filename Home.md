@@ -14,3 +14,7 @@ _init_.py---from .fibo import fib
 
 import test.fibo
 test.fibo.fib(100)
+
+install pygame cannot change pakagename or fail
+
+http://blog.jobbole.com/46308/
