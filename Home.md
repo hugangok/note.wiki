@@ -5,3 +5,5 @@ vim enter **%s/;/^M/g** ---windows:Ctrl hold,key down Q,leave,enter ;Ctrl+q,then
 vim **%s/\n/\s/g**       --- \n enter   \s space
 
 python -m http.server 8000
+
+d:----cd file\a\python
