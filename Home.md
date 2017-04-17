@@ -9,3 +9,8 @@ python -m http.server 8000
 d:----cd file\a\python
 
 cd.. ----back
+
+__init__.py---from .fibo import fib
+
+import test.fibo
+test.fibo.fib(100)
