@@ -7,3 +7,5 @@ vim **%s/\n/\s/g**       --- \n enter   \s space
 python -m http.server 8000
 
 d:----cd file\a\python
+
+cd.. ----back
