@@ -17,4 +17,6 @@ test.fibo.fib(100)
 
 install pygame cannot change pakagename or fail
 
+// operator instead / operator
+
 http://blog.jobbole.com/46308/
