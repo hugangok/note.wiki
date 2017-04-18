@@ -19,4 +19,6 @@ install pygame cannot change pakagename or fail
 
 // operator instead / operator
 
+Karrigell 
+
 http://blog.jobbole.com/46308/
